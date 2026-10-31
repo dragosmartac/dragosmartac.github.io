@@ -1,1 +1,83 @@
-Welcome!
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Dragos Martac — software engineer. Résumé and publications.">
+    <title>Dragos Martac</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.7;
+        color: #252525;
+        background: #faf9f6;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: clamp(48px, 10vw, 112px) 24px;
+      }
+
+      h1 {
+        margin: 0 0 20px;
+        font-size: clamp(2rem, 6vw, 2.75rem);
+        line-height: 1.2;
+        letter-spacing: -0.04em;
+      }
+
+      p { margin: 0; }
+
+      section {
+        margin-top: 40px;
+        padding-top: 24px;
+        border-top: 1px solid #d9d7d1;
+      }
+
+      h2 { margin: 0 0 16px; font-size: 1.1rem; }
+      ul { margin: 0; padding-left: 20px; }
+      li + li { margin-top: 16px; }
+      a { color: #315b85; text-underline-offset: 4px; }
+      a:hover { text-decoration-thickness: 2px; }
+      a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+      small { display: block; color: #63605b; font-size: 0.875rem; }
+
+      @media (prefers-color-scheme: dark) {
+        :root { color: #e9e7e2; background: #1b1c1e; }
+        section { border-color: #3d3e40; }
+        a { color: #a5c8ed; }
+        small { color: #b1afa9; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Dragos Martac</h1>
+      <p>
+
+        I'm Dragos, a software engineer. Recently, I've focused on making sure teams have the right data to understand how their systems behave and whether changes are working. That has involved building datasets that power metrics, making systems easier to debug through data, and supporting experimentation.
+
+        <br/><br/>
+
+        I graduated from Imperial College London with an MEng in Computing in 2021.
+      </p>
+
+      <section aria-labelledby="files-heading">
+        <h2 id="files-heading">Files</h2>
+        <ul>
+          <li>
+            <a href="resume/cv_dragos_martac.pdf">Résumé</a>
+            <small>PDF</small>
+          </li>
+          <li>
+            <a href="fse2024/privacycat_sapienz_camera_ready.pdf">Automated End-to-End Dynamic Taint Analysis for WhatsApp</a>
+            <small>Co-authored paper · <a href="https://2024.esec-fse.org/details/fse-2024-industry/3/Automated-End-to-End-Dynamic-Taint-Analysis-for-WhatsApp">FSE 2024</a> · PDF</small>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
